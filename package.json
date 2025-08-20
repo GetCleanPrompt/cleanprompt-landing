@@ -1,0 +1,8 @@
+{
+  "name": "cleanprompt-landing",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@vercel/postgres": "^0.8.0"
+  }
+}
